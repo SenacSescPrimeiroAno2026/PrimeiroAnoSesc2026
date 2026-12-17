@@ -217,7 +217,8 @@
       object-fit: contain;
     }
 
-    .galeria-vitrais .foto-trabalho {
+    .galeria-vitrais .foto-trabalho,
+    .foto-vertical .foto-trabalho {
       aspect-ratio: 3 / 4;
     }
 
